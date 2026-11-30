@@ -1,0 +1,828 @@
+{
+  "title": "ZOPAIR WORKS — ownership register",
+  "owner": {
+    "name_en": "Aly Hussein Zopair",
+    "name_ar": "علي حسين زبير",
+    "location": "Ismailia, Egypt",
+    "github": "zopair",
+    "email": "zopairaly@gmail.com"
+  },
+  "issued": "2026-11-30",
+  "site": "https://zopair.github.io/product-ownership",
+  "repository": "https://github.com/zopair/product-ownership",
+  "fingerprint_recipe": "sha256('<no>|<slug>|<name_en plain text>|<url>|<issued>')",
+  "certificates": [
+    {
+      "no": "ZOP-2026-001",
+      "slug": "mizan-ar",
+      "name_en": "Mizan — Sales &amp; Profit Analyzer (Arabic Edition)",
+      "name_ar": "ميزان — نظام تحليل أرباح المتاجر الذكي",
+      "cat": "products",
+      "cat_en": "Products for sale",
+      "platform": "Gumroad",
+      "url": "https://zopair.gumroad.com/l/jumwtt",
+      "price": "$29",
+      "repo": null,
+      "desc_en": "A browser tool that turns a sales export (CSV or Excel) into a clear sales and profit dashboard. The files stay on the buyer's device.",
+      "desc_ar": "أداة تعمل في المتصفح تحوّل ملف مبيعات (CSV أو Excel) إلى لوحة مبيعات وأرباح واضحة، وتبقى الملفات على جهاز المشتري.",
+      "fingerprint": "d1915a7756e0dc42b0f50888b50bd91b5b10c833c7608f1642f8dcc8d69fd332"
+    },
+    {
+      "no": "ZOP-2026-002",
+      "slug": "mizan-en",
+      "name_en": "Mizan — Sales Analyzer (English Edition)",
+      "name_ar": "ميزان — النسخة الإنجليزية",
+      "cat": "products",
+      "cat_en": "Products for sale",
+      "platform": "Gumroad",
+      "url": "https://zopair.gumroad.com/l/mizan-en",
+      "price": "$29",
+      "repo": null,
+      "desc_en": "The English edition of Mizan: a sales export becomes a sales and profit dashboard in the browser, with nothing uploaded.",
+      "desc_ar": "النسخة الإنجليزية من ميزان: تحويل ملف المبيعات إلى لوحة أرباح داخل المتصفح دون رفع أي ملف.",
+      "fingerprint": "bf604895fab206536c9d9685e05450a88733e3096ff96945b634107ebe67f9de"
+    },
+    {
+      "no": "ZOP-2026-003",
+      "slug": "separate-ledgers",
+      "name_en": "Separate Ledgers — Budget &amp; Profit Pack",
+      "name_ar": "دفاتر منفصلة — حزمة الميزانية والأرباح",
+      "cat": "products",
+      "cat_en": "Products for sale",
+      "platform": "Gumroad",
+      "url": "https://zopair.gumroad.com/l/pufmfd",
+      "price": "$35",
+      "repo": null,
+      "desc_en": "Keeps household money and home-business profit in two separate ledgers, so what the business really earns is visible.",
+      "desc_ar": "يفصل فلوس البيت عن أرباح المشروع في دفترين منفصلين، فيظهر صافي ما يكسبه المشروع فعلاً.",
+      "fingerprint": "9ab03ec54b11ccacd241e602b9469f949f691f2e279fcd2992aeddf1bf27e5a9"
+    },
+    {
+      "no": "ZOP-2026-004",
+      "slug": "digital-shield",
+      "name_en": "ZOPAIR Digital Shield — Offline File Encryptor",
+      "name_ar": "درع زوبير الرقمي — تشفير الملفات دون إنترنت",
+      "cat": "products",
+      "cat_en": "Products for sale",
+      "platform": "Gumroad",
+      "url": "https://zopair.gumroad.com/l/digital-shield",
+      "price": "$35",
+      "repo": null,
+      "desc_en": "A single HTML tool that locks a file with a password, offline in the browser: no account and no server.",
+      "desc_ar": "أداة HTML واحدة تقفل أي ملف بكلمة سر، دون إنترنت وداخل المتصفح: بلا حساب وبلا سيرفر.",
+      "fingerprint": "c2ba4a772de94be558dbe30a3dba2f0669d902ffcebc04c6a1c5d6d64a8c85b9"
+    },
+    {
+      "no": "ZOP-2026-005",
+      "slug": "smart-store",
+      "name_en": "smart store 🏪",
+      "name_ar": "المتجر الذكي",
+      "cat": "stores",
+      "cat_en": "Storefronts &amp; portfolio",
+      "platform": "Google Sites",
+      "url": "https://sites.google.com/view/smart-store-zopair",
+      "price": null,
+      "repo": null,
+      "desc_en": "The official storefront on Google Sites. Products are bought and delivered through Gumroad.",
+      "desc_ar": "واجهة المتجر الرسمية على جوجل سايتس، والشراء والتسليم يتمّان عبر جمرود.",
+      "fingerprint": "fecc6b5bdbf781335d806f6c011ab69cdad7a6f60b46868e441bf181b221f612"
+    },
+    {
+      "no": "ZOP-2026-006",
+      "slug": "gumroad-store",
+      "name_en": "Aly Zopair — Gumroad store",
+      "name_ar": "متجر علي زبير على جمرود",
+      "cat": "stores",
+      "cat_en": "Storefronts &amp; portfolio",
+      "platform": "Gumroad",
+      "url": "https://zopair.gumroad.com",
+      "price": null,
+      "repo": null,
+      "desc_en": "The Gumroad storefront that lists and sells the products in this register.",
+      "desc_ar": "متجر جمرود الذي يعرض ويبيع المنتجات المسجلة هنا.",
+      "fingerprint": "3e997e857e6cc6bb44d6d6c41ab58cd26289b4ced9ef0fdc56d0dbca2d60fa69"
+    },
+    {
+      "no": "ZOP-2026-007",
+      "slug": "portfolio-sites",
+      "name_en": "Aly Zopair — Portfolio (Google Sites)",
+      "name_ar": "علي زبير — البورتفوليو على جوجل سايتس",
+      "cat": "stores",
+      "cat_en": "Storefronts &amp; portfolio",
+      "platform": "Google Sites",
+      "url": "https://sites.google.com/view/alyzopair-portfolio",
+      "price": null,
+      "repo": null,
+      "desc_en": "Portfolio site: product gallery, live demos and links, strongest projects first.",
+      "desc_ar": "موقع بورتفوليو: معرض المنتجات والنماذج الحية والروابط، والأقوى في المقدمة.",
+      "fingerprint": "ef1615cda6203615e11b9eb5b57fa3066e04040b697031b290300f5d37e78ef9"
+    },
+    {
+      "no": "ZOP-2026-008",
+      "slug": "engineering-lab",
+      "name_en": "Zubair Engineering Lab",
+      "name_ar": "معمل زبير الهندسي",
+      "cat": "stores",
+      "cat_en": "Storefronts &amp; portfolio",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/Zubair-Engineering-Lab/",
+      "price": null,
+      "repo": "Zubair-Engineering-Lab",
+      "desc_en": "Portfolio hub with reviewed work samples, evidence levels and live GitHub Pages demos.",
+      "desc_ar": "مركز بورتفوليو بنماذج عمل مراجعة ومستويات إثبات ونماذج حية على GitHub Pages.",
+      "fingerprint": "0810f945cf0243baf605d3b58b4461b7f5401b8dfb61598e20cdb997eac32f8f"
+    },
+    {
+      "no": "ZOP-2026-009",
+      "slug": "opportunity-hub",
+      "name_en": "Remote Opportunity Hub",
+      "name_ar": "خريطة الفرص",
+      "cat": "stores",
+      "cat_en": "Storefronts &amp; portfolio",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/Zubair-Engineering-Lab/remote-opportunity-hub/",
+      "price": null,
+      "repo": "Zubair-Engineering-Lab",
+      "desc_en": "Source-linked remote job board page, English by default with an Arabic toggle.",
+      "desc_ar": "صفحة وظائف عن بُعد بروابط مصدرية، إنجليزي افتراضياً مع تبديل للعربية.",
+      "fingerprint": "734c2a046cc8e6985629aeb6485c3e6dc605531a3a43711e0e24f4beb348b530"
+    },
+    {
+      "no": "ZOP-2026-010",
+      "slug": "github-profile",
+      "name_en": "GitHub account — zopair",
+      "name_ar": "حساب جيت هاب — zopair",
+      "cat": "stores",
+      "cat_en": "Storefronts &amp; portfolio",
+      "platform": "GitHub",
+      "url": "https://github.com/zopair",
+      "price": null,
+      "repo": null,
+      "desc_en": "The owner's GitHub account, where every repository named in this register is published.",
+      "desc_ar": "حساب المالك على جيت هاب، وفيه تُنشر كل المستودعات المذكورة في هذا السجل.",
+      "fingerprint": "c4374e7a0ff98314d1761642e896d8e170f08f4aa2271cb21372d3785898f93a"
+    },
+    {
+      "no": "ZOP-2026-011",
+      "slug": "inwork-demo",
+      "name_en": "InWork — Interactive Demo (Fifth Settlement)",
+      "name_ar": "إن وورك — نموذج شرح تفاعلي (التجمع الخامس)",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "Google Sites",
+      "url": "https://sites.google.com/view/inwork0",
+      "price": null,
+      "repo": null,
+      "desc_en": "Interactive simulation of a technical-labour governance platform: client and technician modes, offers, tracking and a demo payment step.",
+      "desc_ar": "محاكاة تفاعلية لمنصة حوكمة العمالة الفنية: وضع عميل ووضع فني، عروض، تتبع، وخطوة دفع تجريبية.",
+      "fingerprint": "5b5b61d8cf62f2427653aad5e7c2ee7121b84e50de46b56f2cbe66a76ab1c0bb"
+    },
+    {
+      "no": "ZOP-2026-012",
+      "slug": "kemet-compass",
+      "name_en": "Kemet Compass ☥",
+      "name_ar": "بوصلة كيميت",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "Google Sites",
+      "url": "https://sites.google.com/view/kemetcompass",
+      "price": null,
+      "repo": null,
+      "desc_en": "A free guide concept for tourists in Egypt: fair prices, safe transport, visa rules and common scams.",
+      "desc_ar": "فكرة دليل مجاني للسائح في مصر: أسعار عادلة، مواصلات آمنة، قواعد التأشيرة، وأشهر النصب.",
+      "fingerprint": "349ea31d7fa795403e922da8d16022e92d2a1cdcd6111b0caab8e381833e8a69"
+    },
+    {
+      "no": "ZOP-2026-013",
+      "slug": "budget-profit-proto",
+      "name_en": "Budget &amp; Profit Pack — Interactive Prototype",
+      "name_ar": "حزمة الميزانية والأرباح — نموذج تفاعلي",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "Google Sites",
+      "url": "https://sites.google.com/view/budget-profit",
+      "price": null,
+      "repo": null,
+      "desc_en": "The interactive prototype behind the Separate Ledgers product: two ledgers, one household and one business.",
+      "desc_ar": "النموذج التفاعلي وراء منتج دفتر منفصل: دفتر للبيت ودفتر للمشروع.",
+      "fingerprint": "6d70151de149cbf3a69c64bbc3f77e62d8433ac7517127875fd1beaf95c6bfbd"
+    },
+    {
+      "no": "ZOP-2026-014",
+      "slug": "qr-generator",
+      "name_en": "Kinetic Generative QR Generator",
+      "name_ar": "مولّد QR توليدي متحرك",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "Google Sites",
+      "url": "https://sites.google.com/view/qrgenerate-",
+      "price": null,
+      "repo": null,
+      "desc_en": "An animated, generative QR code generator published as a Google Site.",
+      "desc_ar": "مولّد أكواد QR توليدي متحرك، منشور كموقع جوجل.",
+      "fingerprint": "c9bc37b2d10534229ccf4ad7d3c378c30e27f8b61956ed56ba509ec8436e69df"
+    },
+    {
+      "no": "ZOP-2026-015",
+      "slug": "mizan-landing",
+      "name_en": "Mizan — Landing Page",
+      "name_ar": "ميزان — الصفحة التسويقية",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/mizan/",
+      "price": null,
+      "repo": "mizan",
+      "desc_en": "Marketing landing page for Mizan. It carries no application code.",
+      "desc_ar": "صفحة تسويقية لميزان، ولا تحتوي كود التطبيق.",
+      "fingerprint": "63298a8f8c04409b05d3fed66b6cb4a72b5b34f433ac256441a843a1bf46aa0a"
+    },
+    {
+      "no": "ZOP-2026-016",
+      "slug": "inwork-beta",
+      "name_en": "InWork — Work &amp; Opportunity Discovery (Beta)",
+      "name_ar": "إن وورك — فرص شغل تناسبك (تجريبي)",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/inwork/",
+      "price": null,
+      "repo": "inwork",
+      "desc_en": "Arabic-first web app for discovering work and opportunities.",
+      "desc_ar": "تطبيق ويب عربي أولاً لاكتشاف فرص العمل.",
+      "fingerprint": "5ce652505c254e9c8f8c4ce595c7de484aa0134aa34571b54482a91ca779c154"
+    },
+    {
+      "no": "ZOP-2026-017",
+      "slug": "inwork-poc",
+      "name_en": "InWork — Technical Labour Governance (PoC)",
+      "name_ar": "إن وورك — حوكمة العمالة الفنية (نموذج)",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/inwork-poc/",
+      "price": null,
+      "repo": "inwork-poc",
+      "desc_en": "Proof of concept for governing and connecting technical tradespeople with service customers.",
+      "desc_ar": "نموذج أولي لحوكمة وربط الفنيين بعملاء الخدمة.",
+      "fingerprint": "4c29cefda7b405a23ca9212a555101b3b51fa93661d26cb78e6087829af6fcda"
+    },
+    {
+      "no": "ZOP-2026-018",
+      "slug": "egypt-export",
+      "name_en": "Egypt Global Export Opportunities",
+      "name_ar": "فرص التصدير المصرية العالمية",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/Egypt-Global-Export-Opportunities/",
+      "price": null,
+      "repo": "Egypt-Global-Export-Opportunities",
+      "desc_en": "Static MVP for Egyptian factories and SMEs: filters, a bilingual quote generator and CSV export. Opportunities are simulated and clearly labelled.",
+      "desc_ar": "نموذج أولي للمصانع والشركات الصغيرة المصرية: فلاتر، مولّد عروض أسعار ثنائي اللغة، وتصدير CSV. الفرص محاكاة وموسومة بوضوح.",
+      "fingerprint": "78d34c00a0c0e6f1db813b190b67034baa416b32f8c2b6fe81f046806d95a439"
+    },
+    {
+      "no": "ZOP-2026-019",
+      "slug": "wakeel",
+      "name_en": "WAKEEL Export",
+      "name_ar": "وكيل للتصدير",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/WAKEEL/",
+      "price": null,
+      "repo": "WAKEEL",
+      "desc_en": "An independent proposal for participatory Egyptian export enablement. A static PWA prototype, not a government service.",
+      "desc_ar": "مقترح مستقل لتمكين التصدير المصري بمشاركة الجميع. نموذج PWA ثابت، وليس خدمة حكومية.",
+      "fingerprint": "c4634a59b4d619e512f7d102f45df9e97601063b9e48b6e1063a289bca9c8dae"
+    },
+    {
+      "no": "ZOP-2026-020",
+      "slug": "zforge",
+      "name_en": "ZForge",
+      "name_ar": "زفورج",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/ZForge/",
+      "price": null,
+      "repo": "ZForge",
+      "desc_en": "Open-source platform for planning, orchestrating, executing and verifying software tasks through agent workflows.",
+      "desc_ar": "منصة مفتوحة المصدر لتخطيط مهام البرمجة وتنسيقها وتنفيذها والتحقق منها عبر وكلاء.",
+      "fingerprint": "f9c4a3e07df42d1ff03328b8d91cfd1fa98f61a629417d1dd219134e5d758737"
+    },
+    {
+      "no": "ZOP-2026-021",
+      "slug": "aragon",
+      "name_en": "ARAGON",
+      "name_ar": "أراجون",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/ARAGON-/",
+      "price": null,
+      "repo": "ARAGON-",
+      "desc_en": "Free Arabic web tools that run on GitHub Pages with no external dependencies.",
+      "desc_ar": "أدوات ويب عربية مجانية تعمل على GitHub Pages دون اعتماديات خارجية.",
+      "fingerprint": "3e04dcdd9cbfd4f4ba5551b626e363f6adedb39aa7f23de58e501f58887456e2"
+    },
+    {
+      "no": "ZOP-2026-022",
+      "slug": "carexit",
+      "name_en": "CarExit Platform",
+      "name_ar": "منصة التخارج من السيارات",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/-CarExit-Platform/",
+      "price": null,
+      "repo": "-CarExit-Platform",
+      "desc_en": "Arabic MVP for managing car exits, instalment contracts and settlement simulation, running in the browser.",
+      "desc_ar": "نموذج عربي لإدارة تخارج السيارات وعقود التقسيط ومحاكاة التسوية، يعمل داخل المتصفح.",
+      "fingerprint": "c39040532e879078562d6a1a87cc8b294bb5ab1088cd9759d3a8f0003ccd751e"
+    },
+    {
+      "no": "ZOP-2026-023",
+      "slug": "nexapay",
+      "name_en": "NexaPay — Next Generation Pay",
+      "name_ar": "نيكسا باي",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/NexaPay-Nexa-Next-Generation-Pay/",
+      "price": null,
+      "repo": "NexaPay-Nexa-Next-Generation-Pay",
+      "desc_en": "Arabic mobile-first interface concept for an international freelance account in USD inside an Egyptian finance experience. Interface only.",
+      "desc_ar": "تصور واجهة عربي موبايل-أولاً لحساب عمل حر دولي بالدولار داخل تجربة مالية مصرية. واجهة فقط.",
+      "fingerprint": "c802fcb3eb8ea69e4983935786064f765d9a934547fc0f4fcfe0532d673ff310"
+    },
+    {
+      "no": "ZOP-2026-024",
+      "slug": "rewak",
+      "name_en": "رِواق — Development Demo",
+      "name_ar": "رِواق للتطوير — نموذج تجريبي",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/Zubair_AI_Army/",
+      "price": null,
+      "repo": "Zubair_AI_Army",
+      "desc_en": "Demo of personal agent worker modules with Node.js CI and GitHub Pages deployment.",
+      "desc_ar": "نموذج وحدات وكلاء شخصية مع تكامل مستمر ونشر على GitHub Pages.",
+      "fingerprint": "a1e161ce2fb4fe491b17ab72caed196c54c09747755a3b06607964d909833c68"
+    },
+    {
+      "no": "ZOP-2026-025",
+      "slug": "sentinel",
+      "name_en": "SENTINEL — Adaptive Cyber Deception",
+      "name_ar": "سنتينل — خداع سيبراني تكيّفي",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/SENTINEL/",
+      "price": null,
+      "repo": "SENTINEL",
+      "desc_en": "Cyber-deception research lab: inert synthetic decoys, controlled policies and reproducible telemetry. MIT licence.",
+      "desc_ar": "معمل بحثي في الخداع السيبراني: فخاخ صناعية خاملة، سياسات مضبوطة، وقياسات قابلة للتكرار. رخصة MIT.",
+      "fingerprint": "cbaeb78955ead07b2b011e8856ab0d78c45556f5d5fcb68d58c670564f1b00cd"
+    },
+    {
+      "no": "ZOP-2026-026",
+      "slug": "security-matrix",
+      "name_en": "SecurityMatrix — SOC",
+      "name_ar": "مصفوفة الأمن — مركز عمليات",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/security_matrix/",
+      "price": null,
+      "repo": "security_matrix",
+      "desc_en": "Defensive cyber-deception reference implementation for observing suspicious automation in an isolated environment. MIT licence.",
+      "desc_ar": "تنفيذ مرجعي دفاعي للخداع السيبراني لمراقبة الأتمتة المشبوهة في بيئة معزولة. رخصة MIT.",
+      "fingerprint": "21a5ed078ee90c12724f951ca4d27916e81bee2583b728325630346d7aa87fbf"
+    },
+    {
+      "no": "ZOP-2026-027",
+      "slug": "siren",
+      "name_en": "Siren-Trap",
+      "name_ar": "سيرين-تراب",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/Siren/",
+      "price": null,
+      "repo": "Siren",
+      "desc_en": "Defensive AI and multimodal security research: semantic lure, session containment, causal assurance.",
+      "desc_ar": "بحث دفاعي في أمن الذكاء الاصطناعي والوسائط المتعددة: طُعم دلالي، احتواء الجلسة، وضمان سببي.",
+      "fingerprint": "33f36334c62512a392092dd5d3577b7c40b63ef039992f63350ba9f042d76735"
+    },
+    {
+      "no": "ZOP-2026-028",
+      "slug": "easyhub",
+      "name_en": "EasyHub — Intent, resolved",
+      "name_ar": "إيزي هَب",
+      "cat": "apps",
+      "cat_en": "Published web apps",
+      "platform": "GitHub Pages",
+      "url": "https://zopair.github.io/EasyHub-/",
+      "price": null,
+      "repo": "EasyHub-",
+      "desc_en": "Serverless intent-to-execution engine that abstracts GitHub's complexity for everyone.",
+      "desc_ar": "محرك بلا سيرفر يحوّل النية إلى تنفيذ ويبسّط تعقيد جيت هاب للجميع.",
+      "fingerprint": "cd435e2896f14b839edf74f8f633eb7efe1fc0bdec5d62740589ae2561c06f8f"
+    },
+    {
+      "no": "ZOP-2026-029",
+      "slug": "nano-binary",
+      "name_en": "ZOPAIR NANO-BINARY",
+      "name_ar": "زوبير نانو-بيناري",
+      "cat": "code",
+      "cat_en": "Research &amp; source code",
+      "platform": "GitHub",
+      "url": "https://github.com/zopair/ZOPAIR-NANO-BINARY",
+      "price": null,
+      "repo": "ZOPAIR-NANO-BINARY",
+      "desc_en": "Research prototype for a geometric representation of binary data: a Python library with tests, MIT licence.",
+      "desc_ar": "نموذج بحثي لتمثيل البيانات الثنائية هندسياً: مكتبة بايثون مع اختبارات، رخصة MIT.",
+      "fingerprint": "9a645056f3e3047888d49f3a51d1841ea4b424fcbac239a666c5d6f0a15b6b03"
+    },
+    {
+      "no": "ZOP-2026-030",
+      "slug": "relaymind",
+      "name_en": "RelayMind Core",
+      "name_ar": "ريلاي مايند",
+      "cat": "code",
+      "cat_en": "Research &amp; source code",
+      "platform": "GitHub",
+      "url": "https://github.com/zopair/relaymind-core",
+      "price": null,
+      "repo": "relaymind-core",
+      "desc_en": "Multilingual vertical-video engine in Python, with CI and 13 regression tests. MIT licence.",
+      "desc_ar": "محرك فيديو رأسي متعدد اللغات بلغة بايثون، مع تكامل مستمر و13 اختبار انحدار. رخصة MIT.",
+      "fingerprint": "4ac57230d476e71fc27ab5e49befa70fc33eaa741eb3c1c3b7c5e328c50d9b24"
+    },
+    {
+      "no": "ZOP-2026-031",
+      "slug": "amazon-kdp",
+      "name_en": "Amazon KDP Production Engine",
+      "name_ar": "محرك إنتاج كتب أمازون",
+      "cat": "code",
+      "cat_en": "Research &amp; source code",
+      "platform": "GitHub",
+      "url": "https://github.com/zopair/Amazon",
+      "price": null,
+      "repo": "Amazon",
+      "desc_en": "Pipeline for KDP books: content audit, illustration generation, EPUB and print PDF output.",
+      "desc_ar": "خط إنتاج لكتب KDP: تدقيق المحتوى، توليد الرسومات، وإخراج EPUB وPDF للطباعة.",
+      "fingerprint": "a3f88e8a6240865d1ccf11c36f82311d041c33a91a7d5615d15b8a066baec241"
+    },
+    {
+      "no": "ZOP-2026-032",
+      "slug": "smart-automation",
+      "name_en": "Zubair Smart Automation",
+      "name_ar": "أتمتة زبير الذكية",
+      "cat": "code",
+      "cat_en": "Research &amp; source code",
+      "platform": "GitHub",
+      "url": "https://github.com/zopair/Zubair-Smart-Automation",
+      "price": null,
+      "repo": "Zubair-Smart-Automation",
+      "desc_en": "Arabic platform for generating small automation tools that run locally in the browser, privacy first.",
+      "desc_ar": "منصة عربية لتوليد أدوات أتمتة صغيرة تعمل محلياً في المتصفح، مع أولوية للخصوصية.",
+      "fingerprint": "d245a60cb7ecaf90e5df2cababecdd2ac08b69add1addfa8350b7604ecd4d0dd"
+    }
+  ],
+  "public_repositories": [
+    {
+      "full_name": "zopair/-CarExit-Platform",
+      "url": "https://github.com/zopair/-CarExit-Platform",
+      "description": "منصة عربية لإدارة تخارج السيارات وعقود التقسيط ومحاكاة التسوية المالية - MVP يعمل داخل المتصفح.",
+      "language": "HTML",
+      "updated_at": "2026-11-29T23:21:07Z"
+    },
+    {
+      "full_name": "zopair/-CLT_ALY",
+      "url": "https://github.com/zopair/-CLT_ALY",
+      "description": "CLT ALY - Android project skeleton (Kotlin, API 33) with CI APK build.",
+      "language": "",
+      "updated_at": "2026-11-29T23:22:11Z"
+    },
+    {
+      "full_name": "zopair/-ZUBAIR-APEX-",
+      "url": "https://github.com/zopair/-ZUBAIR-APEX-",
+      "description": "ZUBAIR APEX - unscoped repository placeholder (README only).",
+      "language": "",
+      "updated_at": "2026-11-29T23:20:34Z"
+    },
+    {
+      "full_name": "zopair/Aly",
+      "url": "https://github.com/zopair/Aly",
+      "description": "Personal workspace repo of Aly Hussein Zopair.",
+      "language": "",
+      "updated_at": "2026-11-29T23:19:50Z"
+    },
+    {
+      "full_name": "zopair/Amazon",
+      "url": "https://github.com/zopair/Amazon",
+      "description": "Amazon KDP Production Engine - automated pipeline for KDP books: content audit, illustration generation, EPUB and print PDF. PoC/MVP.",
+      "language": "Python",
+      "updated_at": "2026-11-29T23:20:22Z"
+    },
+    {
+      "full_name": "zopair/Amazon-work-",
+      "url": "https://github.com/zopair/Amazon-work-",
+      "description": "The Happy Little Train - bilingual KDP production pipeline, GitHub-native and free-first. PoC.",
+      "language": "Python",
+      "updated_at": "2026-11-29T23:21:43Z"
+    },
+    {
+      "full_name": "zopair/ARAGON-",
+      "url": "https://github.com/zopair/ARAGON-",
+      "description": "أراجون - أدوات ويب عربية مجانية تعمل على GitHub Pages بدون اعتماديات خارجية.",
+      "language": "HTML",
+      "updated_at": "2026-11-29T23:20:46Z"
+    },
+    {
+      "full_name": "zopair/cihc-concept",
+      "url": "https://github.com/zopair/cihc-concept",
+      "description": "Unsolicited redesign concept for the Chemical Industries Holding Company (CIHC) website. Single-file HTML.",
+      "language": "HTML",
+      "updated_at": "2026-11-29T23:19:10Z"
+    },
+    {
+      "full_name": "zopair/CLT-Core-Monorepo",
+      "url": "https://github.com/zopair/CLT-Core-Monorepo",
+      "description": "The Central Intelligence of Cloudy_Lap_top (CLT)",
+      "language": "",
+      "updated_at": "2026-02-26T21:22:55Z"
+    },
+    {
+      "full_name": "zopair/CLT-Core-System",
+      "url": "https://github.com/zopair/CLT-Core-System",
+      "description": "Master Command Center for cloudy_Lap_top (CLT)",
+      "language": "",
+      "updated_at": "2026-02-20T16:50:57Z"
+    },
+    {
+      "full_name": "zopair/CLT-Platform",
+      "url": "https://github.com/zopair/CLT-Platform",
+      "description": "The Sovereign Orchestrator for Cloudy_Lap_top (CLT) Ecosystem",
+      "language": "Python",
+      "updated_at": "2026-10-27T11:30:51Z"
+    },
+    {
+      "full_name": "zopair/CLT_Global_System",
+      "url": "https://github.com/zopair/CLT_Global_System",
+      "description": "CLT Global System - concept for a deterministic code-auditing and execution-control layer. Documentation only.",
+      "language": "",
+      "updated_at": "2026-11-29T23:22:16Z"
+    },
+    {
+      "full_name": "zopair/context-radar",
+      "url": "https://github.com/zopair/context-radar",
+      "description": "Context Radar - privacy policy and terms pages for the Context Radar product.",
+      "language": "HTML",
+      "updated_at": "2026-11-29T23:19:04Z"
+    },
+    {
+      "full_name": "zopair/DUBAI-NEXUS-AI",
+      "url": "https://github.com/zopair/DUBAI-NEXUS-AI",
+      "description": "DUBAI-NEXUS-AI - unscoped repository placeholder (README only).",
+      "language": "",
+      "updated_at": "2026-11-29T23:21:18Z"
+    },
+    {
+      "full_name": "zopair/EasyHub-",
+      "url": "https://github.com/zopair/EasyHub-",
+      "description": "serverless intent-to-execution engine abstracting GitHub's complexity for everyone.\"",
+      "language": "HTML",
+      "updated_at": "2026-10-31T19:14:07Z"
+    },
+    {
+      "full_name": "zopair/egy-warehouses-concept",
+      "url": "https://github.com/zopair/egy-warehouses-concept",
+      "description": "Unsolicited redesign concept for the Egyptian General Warehouses Co. website. Single-file HTML.",
+      "language": "HTML",
+      "updated_at": "2026-11-29T23:19:27Z"
+    },
+    {
+      "full_name": "zopair/Egypt-Global-Export-Opportunities",
+      "url": "https://github.com/zopair/Egypt-Global-Export-Opportunities",
+      "description": "Egypt Global Export Opportunities — static MVP/POC for official and investor presentation. Independent tech initiative by Aly Hussein Zopair. منصة فرص التصدير المصرية العالمية (نموذج أولي) — مبادرة تقنية مستقلة.",
+      "language": "HTML",
+      "updated_at": "2026-11-22T21:01:32Z"
+    },
+    {
+      "full_name": "zopair/elnasr-mining-concept",
+      "url": "https://github.com/zopair/elnasr-mining-concept",
+      "description": "Unsolicited redesign concept for El Nasr Mining Co. website. Single-file HTML.",
+      "language": "HTML",
+      "updated_at": "2026-11-29T23:19:33Z"
+    },
+    {
+      "full_name": "zopair/Engine-",
+      "url": "https://github.com/zopair/Engine-",
+      "description": "ENGINE - GitHub-native autonomous agent and workflow engine with local CPU inference (llama.cpp, Qwen2.5-0.5B). PoC/MVP.",
+      "language": "Python",
+      "updated_at": "2026-11-29T23:20:11Z"
+    },
+    {
+      "full_name": "zopair/GT6-Garage-Companion",
+      "url": "https://github.com/zopair/GT6-Garage-Companion",
+      "description": "Offline racing garage simulator and GT6 companion",
+      "language": "",
+      "updated_at": "2026-11-24T23:35:03Z"
+    },
+    {
+      "full_name": "zopair/Gumroad",
+      "url": "https://github.com/zopair/Gumroad",
+      "description": "RelayMind - turn a one-line idea (English or Arabic) into a 1080x1920 vertical video, 100% in the browser, zero monthly cost.",
+      "language": "HTML",
+      "updated_at": "2026-11-29T23:19:45Z"
+    },
+    {
+      "full_name": "zopair/inwork",
+      "url": "https://github.com/zopair/inwork",
+      "description": "InWork - Arabic-first work and opportunity discovery beta. GitHub Pages web app, Android WebView APK, FastAPI backend.",
+      "language": "HTML",
+      "updated_at": "2026-11-29T23:21:13Z"
+    },
+    {
+      "full_name": "zopair/inwork-ai-repo",
+      "url": "https://github.com/zopair/inwork-ai-repo",
+      "description": "In Work AI - Sovereign platform for professional services in Ismailia",
+      "language": "TypeScript",
+      "updated_at": "2026-11-12T01:47:04Z"
+    },
+    {
+      "full_name": "zopair/inwork-poc",
+      "url": "https://github.com/zopair/inwork-poc",
+      "description": "InWork - حوكمة العمالة الفنية (Proof of Concept / MVP) — نموذج تفاعلي للتجمع الخامس، القاهرة الجديدة. المؤسس والمطور: Aly Hussein Zopair",
+      "language": "JavaScript",
+      "updated_at": "2026-11-22T23:59:01Z"
+    },
+    {
+      "full_name": "zopair/Jarvis-android-",
+      "url": "https://github.com/zopair/Jarvis-android-",
+      "description": "Jarvis Android - empty repository reserved for a future Android assistant project.",
+      "language": "",
+      "updated_at": "2026-11-29T23:20:29Z"
+    },
+    {
+      "full_name": "zopair/KDB",
+      "url": "https://github.com/zopair/KDB",
+      "description": "Research lab workspace - empty repository, work in progress.",
+      "language": "",
+      "updated_at": "2026-11-29T23:25:32Z"
+    },
+    {
+      "full_name": "zopair/kima-concept",
+      "url": "https://github.com/zopair/kima-concept",
+      "description": "Unsolicited redesign concept for Egyptian Chemical Industries (KIMA) website. Single-file HTML.",
+      "language": "HTML",
+      "updated_at": "2026-11-29T23:19:22Z"
+    },
+    {
+      "full_name": "zopair/mizan",
+      "url": "https://github.com/zopair/mizan",
+      "description": "الصفحة التسويقية لميزان — نظام تحليل أرباح المتاجر الذكي (صفحة تسويقية فقط، بدون كود التطبيق)",
+      "language": "HTML",
+      "updated_at": "2026-11-22T06:41:00Z"
+    },
+    {
+      "full_name": "zopair/NexaPay-Nexa-Next-Generation-Pay",
+      "url": "https://github.com/zopair/NexaPay-Nexa-Next-Generation-Pay",
+      "description": "واجهة عربية متجاوبة (Mobile-First) لتصور حساب عمل حر دولي بالدولار ضمن تجربة مالية مصرية - نموذج واجهة فقط.",
+      "language": "HTML",
+      "updated_at": "2026-11-29T23:21:49Z"
+    },
+    {
+      "full_name": "zopair/relaymind-core",
+      "url": "https://github.com/zopair/relaymind-core",
+      "description": "RelayMind Core - multilingual vertical-video engine. Python, CI, 13 regression tests. MIT license.",
+      "language": "Python",
+      "updated_at": "2026-11-29T23:19:56Z"
+    },
+    {
+      "full_name": "zopair/security_matrix",
+      "url": "https://github.com/zopair/security_matrix",
+      "description": "SecurityMatrix - defensive cyber-deception reference implementation for observing suspicious automation in an isolated environment. MIT license.",
+      "language": "Python",
+      "updated_at": "2026-11-29T23:22:05Z"
+    },
+    {
+      "full_name": "zopair/SENTINEL",
+      "url": "https://github.com/zopair/SENTINEL",
+      "description": "SENTINEL - adaptive cyber-deception research lab: inert synthetic decoys, controlled policies, reproducible telemetry. MIT license.",
+      "language": "Python",
+      "updated_at": "2026-11-29T23:21:54Z"
+    },
+    {
+      "full_name": "zopair/SINC-OS",
+      "url": "https://github.com/zopair/SINC-OS",
+      "description": "Sovereign Intel Core - AI Agents OS (Independent Project)",
+      "language": "Python",
+      "updated_at": "2026-11-11T01:51:05Z"
+    },
+    {
+      "full_name": "zopair/Siren",
+      "url": "https://github.com/zopair/Siren",
+      "description": "Active Semantic Lure, Session Containment & Counterfactual Causal Assurance Engine for Autonomous AI Agents.",
+      "language": "Python",
+      "updated_at": "2026-11-18T23:29:56Z"
+    },
+    {
+      "full_name": "zopair/Sovereign-AI-Arsenal",
+      "url": "https://github.com/zopair/Sovereign-AI-Arsenal",
+      "description": "Autonomous AI Arsenal Engine",
+      "language": "Python",
+      "updated_at": "2026-11-11T04:15:54Z"
+    },
+    {
+      "full_name": "zopair/STAMP",
+      "url": "https://github.com/zopair/STAMP",
+      "description": "STAMP - digital evidence workspace for creating and managing verifiable evidence records. In development.",
+      "language": "TypeScript",
+      "updated_at": "2026-11-29T23:21:59Z"
+    },
+    {
+      "full_name": "zopair/universal-compute-fabric",
+      "url": "https://github.com/zopair/universal-compute-fabric",
+      "description": "Universal Compute Fabric - hybrid edge-cloud workload orchestration for heterogeneous devices. M2 experimental foundation. Apache license.",
+      "language": "Python",
+      "updated_at": "2026-11-29T23:21:35Z"
+    },
+    {
+      "full_name": "zopair/WAKEEL",
+      "url": "https://github.com/zopair/WAKEEL",
+      "description": "WAKEEL Export - independent proposal for participatory Egyptian export enablement. Static PWA prototype; not a government service.",
+      "language": "HTML",
+      "updated_at": "2026-11-29T23:20:02Z"
+    },
+    {
+      "full_name": "zopair/World-Monitor-Arabic",
+      "url": "https://github.com/zopair/World-Monitor-Arabic",
+      "description": "النسخة العربية من رادار الاستخبارات العالمي World Monitor",
+      "language": "TypeScript",
+      "updated_at": "2026-02-26T16:44:25Z"
+    },
+    {
+      "full_name": "zopair/ZForge",
+      "url": "https://github.com/zopair/ZForge",
+      "description": "Zubair Autonomous Engineering Forge - open-source, zero-budget platform for planning, orchestrating, executing and verifying software tasks through agent workflows. PoC/MVP.",
+      "language": "JavaScript",
+      "updated_at": "2026-11-29T23:16:08Z"
+    },
+    {
+      "full_name": "zopair/Zopair",
+      "url": "https://github.com/zopair/Zopair",
+      "description": "GitHub profile README - Aly Hussein Zopair.",
+      "language": "JavaScript",
+      "updated_at": "2026-11-29T23:20:16Z"
+    },
+    {
+      "full_name": "zopair/ZOPAIR-NANO-BINARY",
+      "url": "https://github.com/zopair/ZOPAIR-NANO-BINARY",
+      "description": "Research prototype exploring nano-binary encoding ideas. Python unittest. MIT license.",
+      "language": "Python",
+      "updated_at": "2026-11-29T23:19:39Z"
+    },
+    {
+      "full_name": "zopair/Zubair-Engineering-Lab",
+      "url": "https://github.com/zopair/Zubair-Engineering-Lab",
+      "description": "Zubair Engineering Lab - portfolio hub with 8 reviewed work samples, evidence levels and live GitHub Pages deployment.",
+      "language": "HTML",
+      "updated_at": "2026-11-29T23:20:55Z"
+    },
+    {
+      "full_name": "zopair/Zubair-Hunter-AI",
+      "url": "https://github.com/zopair/Zubair-Hunter-AI",
+      "description": "Zubair Hunter AI - CLT Sovereign OS concept scaffold. Python prototype.",
+      "language": "Python",
+      "updated_at": "2026-11-29T23:21:30Z"
+    },
+    {
+      "full_name": "zopair/Zubair-Publishing-Engine",
+      "url": "https://github.com/zopair/Zubair-Publishing-Engine",
+      "description": "Zubair Publishing Engine - empty repository reserved for a future publishing project.",
+      "language": "",
+      "updated_at": "2026-11-29T23:21:01Z"
+    },
+    {
+      "full_name": "zopair/Zubair-Smart-Automation",
+      "url": "https://github.com/zopair/Zubair-Smart-Automation",
+      "description": "منصة عربية لتوليد أدوات أتمتة صغيرة تعمل محلياً في المتصفح مع أولوية للخصوصية.",
+      "language": "JavaScript",
+      "updated_at": "2026-11-29T23:20:40Z"
+    },
+    {
+      "full_name": "zopair/Zubair_AI_Army",
+      "url": "https://github.com/zopair/Zubair_AI_Army",
+      "description": "Zubair AI Army - personal agent worker modules with Node.js CI and GitHub Pages deployment. PoC/MVP.",
+      "language": "HTML",
+      "updated_at": "2026-11-29T23:21:24Z"
+    }
+  ],
+  "private_repository_count": 12
+}
