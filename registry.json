@@ -383,8 +383,8 @@
       "url": "https://zopair.github.io/SENTINEL/",
       "price": null,
       "repo": "SENTINEL",
-      "desc_en": "Cyber-deception research lab: inert synthetic decoys, controlled policies and reproducible telemetry. MIT licence.",
-      "desc_ar": "معمل بحثي في الخداع السيبراني: فخاخ صناعية خاملة، سياسات مضبوطة، وقياسات قابلة للتكرار. رخصة MIT.",
+      "desc_en": "Agent execution evidence and verification: signed, hash-chained event records, expected-source inventories, signed checkpoints and session finalization, and a verifier that rebuilds the verdict from the evidence rather than trusting the report. Proprietary, all rights reserved.",
+      "desc_ar": "أدلة تنفيذ الوكيل الذكي والتحقق منها: سجلات أحداث موقّعة ومتسلسلة بالتجزئة، وقوائم مصادر متوقعة، ونقاط تحقق موقّعة وإنهاء للجلسة، ومدقق يعيد بناء الحكم من الأدلة بدلًا من الثقة بالتقرير. ملكية خاصة، جميع الحقوق محفوظة.",
       "fingerprint": "cbaeb78955ead07b2b011e8856ab0d78c45556f5d5fcb68d58c670564f1b00cd"
     },
     {
